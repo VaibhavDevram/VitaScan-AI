@@ -1,5 +1,9 @@
 # VitaScan AI Frontend v2
 
+
+
+![VitaScan AI Preview](https://raw.githubusercontent.com/VaibhavDevram/VaibhavDevram.github.io/main/assets/vitascan.gif)
+
 🩺 VitaScan AI
 
 Secure Longitudinal Health Records & Privacy-Preserving Disease Intelligence
